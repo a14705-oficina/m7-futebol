@@ -30,7 +30,7 @@ Neste projeto foram criadas as seguintes páginas:
 
 * **clubes_inserir.php**
   * Responsável pelo processamento e inserção dos dados dos clubes na base de dados.
-  * 
+    
 * **clubes_editar.php**
   * Permite atualizar os dados de um clube existente.
 
